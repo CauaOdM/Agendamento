@@ -2,7 +2,11 @@ package br.edu.insper.desagil.pi.camelo;
 
 import org.junit.jupiter.api.Test;
 
+import static org.junit.jupiter.api.Assertions.assertEquals;
+
 public class DataTest {
+    private Data d;
+
     @Test
     void diaAcima() {
         d = new Data(2026, 1, 32);
